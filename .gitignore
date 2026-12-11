@@ -13,3 +13,5 @@ test_rules
 Thumbs.db
 .idea/
 .vscode/
+saves/*
+!saves/.gitkeep
