@@ -22,6 +22,8 @@ void printMenu(void)
 {
     printf("\n");
     printf("1 - Génération suivante\n");
+    printf("3 - Sauvegarder la grille\n");
+    printf("4 - Charger une grille\n");
     printf("0 - Quitter\n");
 }
 
